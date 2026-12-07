@@ -142,6 +142,107 @@ dialog h2{margin:0 0 4px;font-size:28px}
 @keyframes hop{30%{transform:translateY(-14px) scale(1.05)}60%{transform:translateY(0) scale(1.06,.94)}}
 @keyframes wob{25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
 @media (max-width:600px){.bav{width:72px;height:72px}.fbtn span{display:none}.fbtn{padding:0 10px}}
+/* ---------- school-sheet activities ---------- */
+.subnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;padding-bottom:12px;border-bottom:2px dashed var(--line)}
+.sbtn{background:var(--soft);font-weight:700;font-size:16px;padding:0 14px;border-radius:999px}
+.sbtn[aria-pressed=true]{background:var(--sun);color:#3A2A00}
+.sheet-h{text-align:center;font-size:clamp(22px,5vw,30px);font-weight:700;margin:4px 0 10px;text-wrap:balance}
+.ss-q{text-align:center;font-size:clamp(17px,4vw,20px);margin:6px 0 12px;text-wrap:balance}
+.shk{animation:shake .4s}
+.obj span,.rp .em,.lsp .em,.ss-fin{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.pa-boxes{display:flex;gap:12px;justify-content:center}
+.pa-box{flex:1;max-width:260px;min-height:150px;border:4px solid var(--ink);border-radius:6px;padding:10px;display:flex;flex-wrap:wrap;gap:6px;align-content:center;justify-content:center;background:var(--paper)}
+.pa-box.wide{max-width:440px}
+.pa-row{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;border:3px solid var(--ink);border-radius:6px;padding:10px}
+.pa-grp{display:flex;flex-wrap:wrap;gap:4px;max-width:210px;justify-content:center}
+.pa-op{font-size:clamp(40px,10vw,56px);font-weight:700}
+.obj{position:relative;min-height:0;width:clamp(44px,11vw,58px);height:clamp(44px,11vw,58px);padding:0;background:transparent;font-size:clamp(32px,8vw,44px);line-height:1}
+.obj i{position:absolute;right:-4px;top:-4px;font-style:normal;font-size:14px;font-weight:700;background:var(--blue);color:var(--paper);border-radius:99px;min-width:22px;height:22px;display:none;align-items:center;justify-content:center;font-family:Andika,sans-serif}
+.obj.cnt i{display:flex}.obj.cnt span{opacity:.55}
+.pa-ans{display:flex;align-items:flex-start;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:16px}
+.pa-eq{display:flex;gap:10px;font-size:clamp(44px,11vw,64px);font-weight:700;line-height:clamp(88px,15vw,112px)}
+#paAns{display:flex;flex-direction:column;align-items:center}
+.ansbox.right{border-color:var(--ok);border-style:solid}
+.cat{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;margin:10px 0 18px;row-gap:6px}
+.chead{width:clamp(70px,16vw,90px);height:clamp(70px,16vw,90px);border-radius:50%;background:var(--paper);border:3px solid var(--ink);padding:4px;margin-right:-6px;z-index:2;flex:none}
+.chead svg,.ss-fin svg{width:100%;height:100%}
+.seg{position:relative;flex:none;width:clamp(56px,14vw,76px);height:clamp(56px,14vw,76px);border-radius:50%;background:var(--c);border:3px solid var(--ink);margin:0 -3px 14px;display:flex;align-items:center;justify-content:center;font-size:clamp(19px,5vw,28px);font-weight:700;color:#1B2433}
+.seg .legs{position:absolute;bottom:-15px;left:30%;width:40%;height:13px;border-left:3px solid var(--ink);border-right:3px solid var(--ink)}
+.seg.gap{background:var(--paper);border-style:dashed;color:var(--ink)}
+.seg.now{outline:4px solid var(--sun);outline-offset:2px;z-index:1;animation:hop .9s infinite}
+.seg.filled{background:light-dark(#CFEFDD,#1E4A33);color:var(--ink)}
+.cat.wiggle .seg{animation:hop .6s 2}
+.ng{max-width:420px;margin:0 auto}
+.ng0{width:25%;border:2px solid var(--ink);border-bottom:0}
+.ngrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:2px solid var(--ink)}
+.ngrid .ngc{border:1px solid var(--ink)}
+.ngc{aspect-ratio:1.2;display:flex;align-items:center;justify-content:center;font-size:clamp(28px,8vw,40px);font-weight:700;background:var(--paper)}
+.ngc.gap{background:light-dark(#F3F6FB,#1A2233)}
+.ngc.now{outline:4px solid var(--sun);outline-offset:-4px;animation:hop .9s infinite}
+.ngc.filled{color:var(--blue);background:light-dark(#E3F6EC,#123326)}
+.pa-col{display:flex;flex-direction:column;align-items:center;gap:4px}
+.pa-n{font-size:clamp(36px,9vw,52px)}
+.ctbank{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:420px;margin:0 auto;border:3px solid var(--ink)}
+.ctbank button{border-radius:0;border:1.5px solid var(--ink);background:var(--paper);font-size:clamp(32px,9vw,46px);font-weight:700;min-height:80px}
+.ctbank button.used{opacity:.25}
+.ss-head{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.ss-star{position:relative;width:90px;height:86px;flex:none}.ss-star svg{width:100%;height:100%}
+.ss-star span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding-top:10px;font-weight:700;font-size:22px;color:#1B2433}
+.ss-steps{display:flex;gap:6px;margin-top:6px}.ss-steps span{width:34px;height:34px;border-radius:50%;background:var(--soft);display:flex;align-items:center;justify-content:center;font-weight:700}
+.ss-steps .now{background:var(--blue);color:var(--paper)}.ss-steps .done{background:var(--sun);color:#3A2A00}
+.ss-stars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:520px;margin:0 auto}
+.sst{position:relative;background:transparent;padding:0;aspect-ratio:1;min-height:0}
+.sst svg{width:100%;height:100%;fill:var(--paper);stroke:var(--ink);stroke-width:3;stroke-linejoin:round}
+.sst.col svg{fill:var(--fill)}
+.sst span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding-top:10%;font-size:clamp(13px,3.4vw,20px);font-weight:700}
+.sst.col span{color:#fff}
+.ss-read{text-align:center;font-size:clamp(28px,8vw,46px);font-weight:700;line-height:1.6;margin:10px 0;text-wrap:balance}
+.ss-read mark{background:var(--sun);color:#1B2433;border-radius:8px;padding:0 6px}
+.ss-slots{display:flex;justify-content:center;gap:8px}
+.ss-slots span{width:64px;height:72px;border:3px dashed var(--blue);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:700}
+.ss-slots span.got{border-style:solid;border-color:var(--ok)}
+.ss-blank{display:inline-flex;gap:2px;justify-content:center;border-bottom:4px solid var(--ink);margin:0 6px;min-width:90px;min-height:1.2em;vertical-align:bottom}
+.ss-blank i{font-style:normal;min-width:.55em;color:var(--blue)}
+.ss-tiles{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:12px 0}
+.ss-tiles button{width:66px;height:72px;font-size:40px;font-weight:700;background:light-dark(#FFF7D6,#3B3215);border:2px dashed var(--ink);border-radius:10px}
+.ss-tiles button.used{opacity:.25}
+.ss-fin{width:160px;height:160px;margin:0 auto}
+.ss-tr{height:clamp(160px,30vw,220px)}
+.rp-grid{display:flex;flex-direction:column;gap:10px;max-width:640px;margin:0 auto}
+.rp-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:6px;border-radius:14px}
+.rp-row.rdone{background:light-dark(#E3F6EC,#123326)}
+.rp{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:var(--paper);border:3px solid var(--ink);border-radius:6px;padding:6px 2px;min-height:104px}
+.rp.t{border-width:5px;background:var(--soft)}
+.rp .em{font-size:clamp(34px,9vw,48px);line-height:1.1}
+.rp .em.txt{font-family:Andika,sans-serif;font-weight:700;font-size:clamp(22px,6vw,30px);color:var(--muted)}
+.rp .lbl{font-weight:700;font-size:clamp(16px,4vw,20px)}
+.rp.col{background:var(--rc);color:#fff;border-color:var(--rc)}.rp.col .em.txt{color:#fff}
+.flower{position:relative;width:min(340px,86vw);aspect-ratio:1;margin:10px auto}
+.petal,.fcenter{position:absolute;left:50%;top:50%;border-radius:50%;border:4px solid var(--ink);font-weight:700;font-size:clamp(20px,5.5vw,26px);padding:0;min-height:0}
+.petal{width:34%;height:34%;margin:-17% 0 0 -17%;background:var(--paper);transform:rotate(var(--a)) translateX(min(110px,28vw)) rotate(calc(-1 * var(--a)))}
+.fcenter{width:33%;height:33%;margin:-16.5% 0 0 -16.5%;background:var(--sun);z-index:2;color:#1B2433}
+.petal.col{background:#2E9B56;color:#fff}
+.petal.shk{animation:flash .5s}
+@keyframes flash{50%{background:#F6B3AA}}
+.flower.bloom{animation:pop .6s}
+.ls-head{display:flex;align-items:center;gap:14px;justify-content:center;flex-wrap:wrap}
+.ls-big{font-size:clamp(64px,16vw,96px);font-weight:700;line-height:1;letter-spacing:4px}
+.ls-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:520px;margin:10px auto}
+.lsp{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--paper);border:3px solid var(--line);border-radius:16px;padding:12px}
+.lsp .em{font-size:clamp(60px,17vw,92px);line-height:1}
+.ls-line{width:80%;height:48px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);position:relative;display:flex;align-items:center;justify-content:center}
+.ls-line::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px dashed var(--muted)}
+.ls-line b{position:relative;font-size:40px;color:var(--blue)}
+.lsp.col{border-color:var(--ok);background:light-dark(#E3F6EC,#123326)}
+.trbox{position:relative;width:100%;max-width:640px;height:clamp(220px,46vw,320px);margin:8px auto;background:var(--paper);border:3px solid var(--line);border-radius:18px;touch-action:none;overflow:hidden;--trline:#C9D3E3}
+.trbox canvas{position:absolute;inset:0;width:100%;height:100%}
+.tr-ink{touch-action:none;cursor:crosshair}
+.trbox.traced{border-color:var(--ok)}
+.trgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:10px 0}
+.trgrid button{min-height:44px;padding:0;font-weight:700;font-size:18px;background:var(--soft);border-radius:10px}
+.trgrid button.ok{background:light-dark(#CFEFDD,#1E4A33)}
+.trgrid button.cur{outline:3px solid var(--blue);outline-offset:1px}
+@media (max-width:600px){.tabs button{font-size:13px}.tabs svg{width:26px;height:26px}.sbtn{font-size:15px;padding:0 12px}}
 @keyframes draw{to{stroke-dashoffset:0}}@keyframes fade{to{opacity:1}}
 @keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 @keyframes pop{50%{transform:scale(1.25)}}@keyframes pulse{50%{transform:scale(1.06)}}
@@ -159,6 +260,7 @@ dialog h2{margin:0 0 4px;font-size:28px}
 <button role="tab" id="tab-between" aria-controls="between" aria-selected="false"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="9" width="8" height="14" rx="2"></rect><rect x="12" y="9" width="8" height="14" rx="2" stroke-dasharray="3 2.5"></rect><rect x="22" y="9" width="8" height="14" rx="2"></rect></svg>In between</button>
 <button role="tab" id="tab-words" aria-controls="words" aria-selected="false"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" aria-hidden="true"><path d="M16 8C12 5 7 5 3 6v19c4-1 9-1 13 2 4-3 9-3 13-2V6c-4-1-9-1-13 2z"></path><path d="M16 8v19"></path></svg>Sight words</button>
 <button role="tab" id="tab-phonics" aria-controls="phonics" aria-selected="false"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="9" width="8" height="14" rx="2"></rect><rect x="12" y="9" width="8" height="14" rx="2" stroke-dasharray="3 2.5"></rect><rect x="22" y="9" width="8" height="14" rx="2"></rect><path d="M14.5 14a1.6 1.6 0 1 1 2.2 1.5c-.5.2-.7.6-.7 1.1M16 19.2v.1"></path></svg>Phonics</button>
+<button role="tab" id="tab-tracing" aria-controls="tracing" aria-selected="false"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 25c4-10 8-16 11-16s3 6 0 9-5 1-2-3 7-6 10-5" stroke-dasharray="2.5 3.5"></path><path d="M20 26l7-7 2 2-7 7h-2z"></path></svg>Trace</button>
 </div>
 <div class="buddy">
 <button class="bav" id="budav" aria-label="Tap your buddy"></button>
@@ -169,6 +271,8 @@ dialog h2{margin:0 0 4px;font-size:28px}
 </div>
 
 <section id="math" class="card" role="tabpanel" aria-labelledby="tab-math">
+<div class="subnav" role="group" aria-label="Choose an activity"><button class="sbtn" data-sub="hops" aria-pressed="false">Number line</button><button class="sbtn" data-sub="pics" aria-pressed="false">Picture adding</button></div>
+<div class="sub" data-sub="hops">
 <div class="stage" id="stage">
 <div class="row between qrow">
 <div class="q" id="q"><span id="qt" aria-live="polite">3 + 2 =</span><div class="apad" id="apadBox"><canvas id="acv" aria-label="Answer box: write your answer with your finger"></canvas><span class="aph" id="aph">?</span></div></div>
@@ -197,9 +301,13 @@ dialog h2{margin:0 0 4px;font-size:28px}
 <div class="row" style="margin-top:12px"><button class="chip" id="tapToggle" aria-pressed="false">Use number buttons instead</button></div>
 <div class="pad" id="pad" hidden style="margin-top:10px"></div>
 <div class="row" style="margin-top:14px"><button class="next" id="next">Next problem</button></div>
+</div>
+<div class="sub" data-sub="pics" hidden><div id="paApp"></div></div>
 </section>
 
 <section id="between" class="card" role="tabpanel" aria-labelledby="tab-between" hidden>
+<div class="subnav" role="group" aria-label="Choose an activity"><button class="sbtn" data-sub="seq" aria-pressed="false">In between</button><button class="sbtn" data-sub="grid" aria-pressed="false">Number grid</button><button class="sbtn" data-sub="tens" aria-pressed="false">Count by 10s</button></div>
+<div class="sub" data-sub="seq">
 <div class="row between">
 <div class="row" id="bmodes"><button class="chip" data-m="mid">In between</button><button class="chip" data-m="before">Before</button><button class="chip" data-m="after">After</button></div>
 <div class="row"><button class="icon" id="bhear" aria-label="Read the question out loud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"></path><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"></path></svg></button><span id="branges"><button class="chip" data-r="10">1–10</button> <button class="chip" data-r="20">1–20</button> <button class="chip" data-r="30">1–30</button></span></div>
@@ -214,9 +322,14 @@ dialog h2{margin:0 0 4px;font-size:28px}
 <div class="row" style="margin-top:12px"><button class="chip" id="btap" aria-pressed="false">Use number buttons instead</button></div>
 <div class="pad" id="bbtns" hidden style="margin-top:10px"></div>
 <div class="row" style="margin-top:14px"><button class="next" id="bnext">Next one</button></div>
+</div>
+<div class="sub" data-sub="grid" hidden><div id="ngApp"></div></div>
+<div class="sub" data-sub="tens" hidden><div id="ctApp"></div></div>
 </section>
 
 <section id="words" class="card" role="tabpanel" aria-labelledby="tab-words" hidden>
+<div class="subnav" role="group" aria-label="Choose an activity"><button class="sbtn" data-sub="cards" aria-pressed="false">Word cards</button><button class="sbtn" data-sub="star" aria-pressed="false">Super Star</button></div>
+<div class="sub" data-sub="cards">
 <div class="row" id="lists"></div>
 <div class="prog" aria-hidden="true"><i id="bar" style="width:0"></i></div>
 <div class="small" id="progt"></div>
@@ -234,9 +347,13 @@ dialog h2{margin:0 0 4px;font-size:28px}
 <div class="row" style="margin-top:8px"><button class="next" id="mineSave">Save my words</button><span class="small" id="mineMsg"></span></div>
 </details>
 <p class="small">Tap the card to hear the word. Words you miss come back sooner. Class words are from her class's high frequency words card; the other lists are Dolch sight words.</p>
+</div>
+<div class="sub" data-sub="star" hidden><div id="ssApp"></div></div>
 </section>
 
 <section id="phonics" class="card" role="tabpanel" aria-labelledby="tab-phonics" hidden>
+<div class="subnav" role="group" aria-label="Choose an activity"><button class="sbtn" data-sub="missing" aria-pressed="false">Missing sounds</button><button class="sbtn" data-sub="rhymepic" aria-pressed="false">Rhyme pictures</button><button class="sbtn" data-sub="flower" aria-pressed="false">Rhyme flowers</button><button class="sbtn" data-sub="letter" aria-pressed="false">Letter sounds</button></div>
+<div class="sub" data-sub="missing">
 <div class="row between">
 <div class="row" id="pmodes"><button class="chip" data-m="first">First sound</button><button class="chip" data-m="middle">Middle sound</button><button class="chip" data-m="last">Last sound</button><button class="chip" data-m="mix">Mix</button></div>
 <button class="icon" id="phear" aria-label="Read the question out loud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"></path><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"></path></svg></button>
@@ -248,6 +365,14 @@ dialog h2{margin:0 0 4px;font-size:28px}
 <div class="fb" id="pfb" aria-live="polite"></div>
 <div class="row" style="margin-top:14px"><button class="next" id="pnext">Next picture</button></div>
 <p class="small">Tap the picture to hear the word, then tap the missing sound. Short-vowel words like her school sheets: first, middle and last sounds.</p>
+</div>
+<div class="sub" data-sub="rhymepic" hidden><div id="rpApp"></div></div>
+<div class="sub" data-sub="flower" hidden><div id="flApp"></div></div>
+<div class="sub" data-sub="letter" hidden><div id="lsApp"></div></div>
+</section>
+
+<section id="tracing" class="card" role="tabpanel" aria-labelledby="tab-tracing" hidden>
+<div class="sub" data-sub="tnum"><div id="trApp"></div></div>
 </section>
 </main>
 
@@ -266,7 +391,7 @@ dialog h2{margin:0 0 4px;font-size:28px}
 
 <script>
 {
-const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const $=s=>document.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const store={get(k,d){try{const v=localStorage.getItem('pp_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('pp_'+k,JSON.stringify(v))}catch(e){}}};
 const rand=n=>Math.floor(Math.random()*n);
 /* ---------- voice: pick the warmest voice this device has ----------
@@ -316,17 +441,17 @@ const FRIENDS=[
  {id:'puff',name:'Puff',need:0,bg:'#DDEBFF',cheer:['You went slow and got it!','Calm and careful. Lovely!','You kept going!'],oops:['Take a slow breath and try again.','No rush. Count again.']},
  {id:'melody',name:'Melody',need:0,bg:'#EEE7FF',cheer:['La la la, you worked it out!','You practiced so well!','That was careful work!'],oops:['Let’s try that one again!','Count with me, one by one.']},
  {id:'berry',name:'Berry',need:0,bg:'#FFE3E0',cheer:['Yay! You kept trying!','Yay! You checked your work!','You worked that out!'],oops:['Mistakes help us learn. Try again!','Look again. You can do it!']},
- {id:'tumble',name:'Tumble',need:5,bg:'#E6F6DC',cheer:['Stomp stomp! You worked hard!','You didn’t give up!','Great counting!'],oops:['I trip too! Get up and try again.','Oops is okay! One more try.']},
- {id:'splash',name:'Splash',need:10,bg:'#DFF3FF',cheer:['Splash! You figured it out!','You took your time. Nice!','Good thinking!'],oops:['Dive back in and count again!','Try the hops one by one.']},
- {id:'gloop',name:'Gloop',need:20,bg:'#DDF7F2',cheer:['Boing! You bounced back!','You tried and tried!','Squish-tastic work!'],oops:['Wobble wobble... try again!','Bounce back! One more go.']},
- {id:'zoomi',name:'Zoomi',need:35,bg:'#FFF1C2',cheer:['You slowed down and got it!','Zoom! You kept trying!','Careful and correct!'],oops:['Slow down and count again!','Let’s go step by step.']}
+ {id:'tumble',name:'Tumble',need:0,bg:'#E6F6DC',cheer:['Stomp stomp! You worked hard!','You didn’t give up!','Great counting!'],oops:['I trip too! Get up and try again.','Oops is okay! One more try.']},
+ {id:'splash',name:'Splash',need:5,bg:'#DFF3FF',cheer:['Splash! You figured it out!','You took your time. Nice!','Good thinking!'],oops:['Dive back in and count again!','Try the hops one by one.']},
+ {id:'gloop',name:'Gloop',need:15,bg:'#DDF7F2',cheer:['Boing! You bounced back!','You tried and tried!','Squish-tastic work!'],oops:['Wobble wobble... try again!','Bounce back! One more go.']},
+ {id:'zoomi',name:'Zoomi',need:30,bg:'#FFF1C2',cheer:['You slowed down and got it!','Zoom! You kept trying!','Careful and correct!'],oops:['Slow down and count again!','Let’s go step by step.']}
 ];
 const SET=10;
 const pick=a=>a[rand(a.length)];
 const F=id=>FRIENDS.find(f=>f.id===id)||FRIENDS[0];
 const isMet=f=>stars>=f.need;
 const svgOf=id=>`<svg viewBox="0 0 400 400" aria-hidden="true">${FR_SVG[id]}</svg>`;
-const HOME={math:'bao',between:'puff',words:'melody',phonics:'berry'},TASK={phonics:'Let\u2019s find the missing sound!',math:'Let\u2019s hop on the number line!',between:'Let\u2019s find the missing number!',words:'Let\u2019s read some words!'};
+const HOME={math:'bao',between:'puff',words:'melody',phonics:'berry',tracing:'tumble'},TASK={tracing:'Let\u2019s trace numbers and letters!',phonics:'Let\u2019s find the missing sound!',math:'Let\u2019s hop on the number line!',between:'Let\u2019s find the missing number!',words:'Let\u2019s read some words!'};
 let curTab='math',buddies=Object.assign({},HOME,store.get('buddies',{})),done=0,partyT=null,partyMode=null,partyFriend=null,pendingSet=false;
 for(const k in HOME)if(!isMet(F(buddies[k])))buddies[k]=HOME[k];
 const bud=()=>F(buddies[curTab]);
@@ -345,13 +470,19 @@ function budTalk(t){$('#budsay').textContent=t}
 function confetti(){const box=$('#party'),C=['#FFC93C','#FF5A5F','#3B9AE1','#7BCB6A','#7B5CD6','#FF9F43'];
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   for(let i=0;i<24;i++){const s=document.createElement('span');s.className='cf';s.style.left=rand(100)+'%';s.style.background=C[i%C.length];s.style.animationDuration=(1.4+Math.random()*1.2)+'s';s.style.animationDelay=(Math.random()*.3)+'s';box.appendChild(s);setTimeout(()=>s.remove(),3000)}}
+let partyQueue=[],partyNow=null;
 function party(f,text,mode,yes,no){
+  /* never replace a pop-up she hasn't closed: queue it. A new friend jumps the queue. */
+  if(!$('#party').hidden&&partyNow){
+    if(mode==='meet'&&partyMode!=='meet'){partyQueue.unshift(partyNow)}
+    else{const it=[f,text,mode,yes,no];if(mode==='meet')partyQueue.unshift(it);else partyQueue.push(it);return}}
+  partyNow=[f,text,mode,yes,no];
   clearTimeout(partyT);partyMode=mode;partyFriend=f;
   $('#pav').innerHTML=svgOf(f.id);$('#pav').style.background=f.bg;$('#ptext').textContent=text;
   $('#pyes').textContent=yes;$('#pno').textContent=no;
   $('#party').hidden=false;if(mode==='meet')confetti();$('#pyes').focus();
 }
-function closeParty(){clearTimeout(partyT);$('#party').hidden=true;if(pendingSet){pendingSet=false;setTimeout(showSet,500)}}
+function closeParty(){clearTimeout(partyT);$('#party').hidden=true;partyNow=null;if(partyQueue.length){const q=partyQueue.shift();setTimeout(()=>party(...q),400);return}if(pendingSet){pendingSet=false;setTimeout(showSet,500)}}
 function showSet(){party(bud(),`You did ${SET} today! Go show a grown-up what you learned.`,'set','Keep playing','Take a break');say(`You did ${SET} today! Show a grown-up what you learned.`)}
 $('#pyes').addEventListener('click',()=>{if(partyMode==='meet')setBuddy(partyFriend.id);closeParty()});
 $('#pno').addEventListener('click',()=>{if(partyMode==='set'){budTalk('Great practice today! See you next time.');say('Great practice today! See you next time.')}closeParty()});
@@ -395,7 +526,7 @@ function makePad(cv,getPen,onStart,thick){
   const end=()=>{cur=null};
   cv.addEventListener('pointerup',end);cv.addEventListener('pointercancel',end);
   const ro=new ResizeObserver(size);ro.observe(cv);
-  return{clear(){strokes=[];redraw()},undo(){strokes.pop();redraw()},count:()=>strokes.length,raw:()=>strokes.filter(s=>!s.er).map(s=>s.p.map(p=>[p[0]*W,p[1]*H]))};
+  return{destroy(){ro.disconnect()},clear(){strokes=[];redraw()},undo(){strokes.pop();redraw()},count:()=>strokes.length,raw:()=>strokes.filter(s=>!s.er).map(s=>s.p.map(p=>[p[0]*W,p[1]*H]))};
 }
 
 
@@ -500,7 +631,7 @@ $('#fixpad').addEventListener('click',e=>{const t=e.target.closest('button');if(
 $('#aundo').addEventListener('click',()=>{apad.undo();$('#confirm').hidden=true});
 $('#aclear').addEventListener('click',()=>{if(solved)return;apad.clear();$('#aph').hidden=false;$('#confirm').hidden=true;$('#fix').hidden=true});
 let tapMode=store.get('tap',false);
-function setTap(v){tapMode=v;store.set('tap',v);[['#pad','#tapToggle'],['#bbtns','#btap']].forEach(([p,t])=>{$(p).hidden=!v;$(t).setAttribute('aria-pressed',v);$(t).textContent=v?'Hide number buttons':'Use number buttons instead'})}
+function setTap(v){tapMode=v;store.set('tap',v);[['#pad','#tapToggle'],['#bbtns','#btap']].forEach(([p,t])=>{$(p).hidden=!v;$(t).setAttribute('aria-pressed',v);$(t).textContent=v?'Hide number buttons':'Use number buttons instead'});document.dispatchEvent(new Event('tapmode'))}
 $('#tapToggle').addEventListener('click',()=>setTap(!tapMode));$('#btap').addEventListener('click',()=>setTap(!tapMode));setTap(tapMode);
 function countAloud(){const {a,b}=prob;const seq=[];for(let k=1;k<=b;k++)seq.push(a+k);say(`Start at ${a}. ${seq.join('. ')}.`)}
 $('#pad').addEventListener('click',e=>{const t=e.target.closest('button');if(t)check(+t.dataset.n,t)});
@@ -610,14 +741,20 @@ const PH_WORDS=[
  ['bed','🛏️'],['net','🥅'],['jet','✈️'],['web','🕸️'],['hen','🐔'],['pen','🖊️'],['ten','🔟'],['leg','🦵'],
  ['pig','🐷'],['pin','📌'],['six','6️⃣'],['zip','🤐'],['lip','👄'],['kid','🧒'],
  ['dog','🐶'],['log','🪵'],['pot','🍲'],['box','📦'],['fox','🦊'],['dot','⚫'],
+ ['gas','⛽'],['cop','👮'],['sad','😢'],['sob','😭'],['mop','🧹'],['men','👬'],
  ['sun','☀️'],['bus','🚌'],['cup','☕'],['nut','🥜'],['tub','🛁'],['bug','🐛'],['hut','🛖'],['run','🏃']
 ];
 const PH_POS={first:0,middle:1,last:2},PH_MODE_NAME={first:'first',middle:'middle',last:'last'};
 const VOWELS=['a','e','i','o','u'],CONS='bcdfghjklmnpqrstvwxyz'.split('');
-function emojiOk(e){try{const c=document.createElement('canvas');c.width=c.height=24;const x=c.getContext('2d');if(!x)return true;
-  x.textBaseline='top';x.font='20px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';x.fillText(e,0,0);
-  const d=x.getImageData(0,0,24,24).data;let colored=0;for(let i=0;i<d.length;i+=4)if(d[i+3]>40&&(Math.abs(d[i]-d[i+1])>30||Math.abs(d[i+1]-d[i+2])>30))colored++;
-  return colored>8}catch(e){return true}}
+/* An emoji counts as drawable if it puts colour on the canvas, or if it draws something
+   (black/grey emoji like a dot or a web) that differs from the device's missing-glyph box. */
+let TOFU=null;
+function glyph(e){const c=document.createElement('canvas');c.width=c.height=24;const x=c.getContext('2d');if(!x)return null;
+  x.textBaseline='top';x.font='20px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';x.fillText(e,0,0);return x.getImageData(0,0,24,24).data}
+function emojiOk(e){try{const d=glyph(e);if(!d)return true;if(!TOFU)TOFU=glyph('\u{10FFFD}')||new Uint8ClampedArray(0);
+  let colored=0,opaque=0,same=TOFU.length===d.length;
+  for(let i=0;i<d.length;i+=4){if(d[i+3]>40){opaque++;if(Math.abs(d[i]-d[i+1])>30||Math.abs(d[i+1]-d[i+2])>30)colored++}if(same&&d[i+3]!==TOFU[i+3])same=false}
+  return colored>8||(opaque>8&&!same)}catch(e){return true}}
 const PH_BANK=PH_WORDS.filter(([,e])=>emojiOk(e));
 /* Worksheet level: the whole set every time, in alphabet order, so she has to find the
    sound herself instead of picking from a few. Vowels for the middle, consonants otherwise. */
@@ -655,8 +792,432 @@ phModes();phNew();
 /* read-only hook for _tests/test_practice_pad.py */
 window.__ph={words:PH_WORDS,get bank(){return PH_BANK},get word(){return phCur[0]},get pos(){return phPos},choices:phChoices};
 
-const TABS=['math','between','words','phonics'];
-function tab(name){if(!TABS.includes(name))name='math';TABS.forEach(t=>{$('#'+t).hidden=t!==name;$('#tab-'+t).setAttribute('aria-selected',t===name)});if(location.hash!=='#'+name)try{history.replaceState(null,'','#'+name)}catch(e){}budTab(name)}
+
+/* =====================================================================
+   School-sheet exercises. Each one copies the layout of a worksheet she
+   brought home, so the screen looks like the paper she knows:
+   - Number line tab:  Picture adding  (Addition within 10 / Halloween / fruit sheets)
+   - In between tab:   Count by 10s    (caterpillar sheet with a number bank)
+   - Sight words tab:  Super Star      (color, trace, read, cut & paste, write)
+   - Phonics tab:      Rhyme pictures, Rhyme flowers, Letter sounds (Tt, Hh ...)
+   - Trace tab:        Numbers 0-20 and letters Aa-Zz
+   The buddy for each tab cheers, hints and celebrates in every exercise.
+   ===================================================================== */
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const NUMW=['zero','one','two','three','four','five','six','seven','eight','nine','ten'];
+const CRAYON=['#E0402F','#2F6BEA','#1C9A55','#F29100','#8A4FD8','#E64C9B'];
+const EMO_OK={};const eok=e=>e&&(EMO_OK[e]!==undefined?EMO_OK[e]:(EMO_OK[e]=emojiOk(e)));
+function shakeEl(el){el.classList.remove('shk');void el.offsetWidth;el.classList.add('shk')}
+function buddyLine(t,speak){budTalk(t);if(speak)say(t)}
+
+/* ---------- sub-activity switcher inside each tab ---------- */
+const SUB_INIT={},SUB_LINE={};
+function showSub(sec,sub){const box=$('#'+sec);const subs=$$('.sub',box);if(!subs.some(s=>s.dataset.sub===sub))sub=subs[0].dataset.sub;
+  subs.forEach(s=>s.hidden=s.dataset.sub!==sub);$$('.subnav .sbtn',box).forEach(b=>b.setAttribute('aria-pressed',b.dataset.sub===sub));
+  store.set('sub_'+sec,sub);initVisible(sec)}
+function initVisible(sec){const box=$('#'+sec);if(!box||box.hidden)return;const v=$$('.sub',box).find(x=>!x.hidden);const f=v&&SUB_INIT[v.dataset.sub];if(f&&!f.done){f.done=true;f()}}
+$$('.subnav').forEach(nav=>nav.addEventListener('click',e=>{const b=e.target.closest('.sbtn');if(!b)return;const sec=nav.closest('section').id;showSub(sec,b.dataset.sub);
+  if(SUB_LINE[b.dataset.sub]){budAnim('hop');budTalk(SUB_LINE[b.dataset.sub]())}}));
+
+/* ---------- handwritten answer box (same reader as the number line) ---------- */
+function makeAnswer(root,opts){
+  root.innerHTML=`<div class="apad ansbox"><canvas aria-label="Write your answer with your finger"></canvas><span class="aph">?</span></div>
+  <div class="row arow"><button class="next achk">Check</button><button class="icon aun">Undo</button><button class="icon acl">Clear</button></div>
+  <div class="confirm acf" hidden><div>I read <b class="arn"></b>. Is that what you wrote?</div><div class="row" style="margin-top:8px"><button class="know ay" style="padding:0 24px">Yes</button><button class="again an" style="padding:0 24px">No</button></div></div>
+  <div class="confirm afx" hidden><div style="margin-bottom:8px">What did you write? Tap it so I can learn your handwriting.</div><div class="pad afp"></div></div>
+  <div class="row" style="margin-top:10px"><button class="chip atg" aria-pressed="false">Use number buttons instead</button></div>
+  <div class="pad akp" hidden style="margin-top:10px"></div>`;
+  const q=s=>root.querySelector(s),cv=q('canvas'),ph=q('.aph');
+  const pad=makePad(cv,()=>({c:'#2F6BEA',er:false}),()=>{ph.hidden=true;q('.acf').hidden=true},Math.max(6,8));
+  let last=null,locked=false;
+  const nums=()=>{let h='';for(let n=0;n<=opts.max;n++)h+=`<button data-n="${n}">${n}</button>`;return h};
+  q('.akp').innerHTML=nums();
+  function give(n,btn){if(locked)return;const ok=opts.onAnswer(n);if(ok){locked=true;root.classList.add('done');q('.ansbox').classList.add('right');if(!pad.count()){ph.textContent=n;ph.style.color='var(--ok)';ph.hidden=false}if(btn)btn.classList.add('right')}
+    else if(btn){btn.classList.remove('wrong');void btn.offsetWidth;btn.classList.add('wrong')}else shakeEl(q('.ansbox'))}
+  q('.achk').addEventListener('click',()=>{if(locked)return;const st=pad.raw().filter(s=>s.length);if(!st.length){opts.onEmpty&&opts.onEmpty();return}
+    const groups=groupStrokes(st),ds=groups.map(readDigit);if(ds.some(d=>d==null)){opts.onEmpty&&opts.onEmpty();return}
+    last={n:+ds.join(''),groups};if(opts.isRight(last.n)){give(last.n);return}
+    q('.arn').textContent=last.n;q('.acf').hidden=false;q('.afx').hidden=true;say(`I read ${last.n}. Is that what you wrote?`)});
+  q('.ay').addEventListener('click',()=>{q('.acf').hidden=true;if(last)give(last.n)});
+  q('.an').addEventListener('click',()=>{q('.acf').hidden=true;q('.afp').innerHTML=nums();q('.afx').hidden=false});
+  q('.afp').addEventListener('click',e=>{const t=e.target.closest('button');if(!t||!last)return;const n=+t.dataset.n;learn(last.groups,n);q('.afx').hidden=true;give(n)});
+  q('.aun').addEventListener('click',()=>{pad.undo();if(!pad.count())ph.hidden=false});
+  q('.acl').addEventListener('click',()=>{if(locked)return;pad.clear();ph.hidden=false;q('.acf').hidden=true;q('.afx').hidden=true});
+  q('.akp').addEventListener('click',e=>{const t=e.target.closest('button');if(t)give(+t.dataset.n,t)});
+  const syncTap=()=>{const v=!!store.get('tap',false);q('.akp').hidden=!v;q('.atg').setAttribute('aria-pressed',v);q('.atg').textContent=v?'Hide number buttons':'Use number buttons instead'};
+  q('.atg').addEventListener('click',()=>setTap(!store.get('tap',false)));
+  document.addEventListener('tapmode',syncTap);syncTap();
+  return{answerBy:give,destroy(){document.removeEventListener('tapmode',syncTap);pad.destroy()}};
+}
+
+/* =====================================================================
+   1. PICTURE ADDING - "Addition within 10", "Halloween Addition Fun", "Addition to 10"
+   ===================================================================== */
+const PA_OBJ=[['🧀','cheese'],['🍎','apples'],['🌳','trees'],['🧦','socks'],['🦆','ducks'],['🏀','balls'],['🎂','cakes'],
+ ['🕯️','candles'],['🌙','moons'],['🍬','candies'],['🏠','houses'],['🎃','pumpkins'],['👻','ghosts'],['🦇','bats'],['🕸️','webs'],
+ ['🥭','mangoes'],['🍉','melons'],['🍐','pears'],['🍊','oranges'],['🍓','strawberries'],['🥟','dumplings'],['⭐','stars']];
+let pa=null;
+function paObjs(){return PA_OBJ.filter(([e])=>eok(e))}
+function paNew(){
+  const objs=paObjs(),a=1+rand(9),b=1+rand(10-a),layout=['boxes','mixed','row'][rand(3)];
+  const k1=objs[rand(objs.length)];let k2=k1;if(layout==='mixed')while(k2===k1)k2=objs[rand(objs.length)];
+  if(pa){pa.timers.forEach(clearTimeout);pa.ans&&pa.ans.destroy()}
+  pa={a,b,layout,k1,k2,tries:0,solved:false,count:0,timers:[]};
+  const items=(n,k,g)=>Array.from({length:n},()=>`<button class="obj" data-g="${g}" aria-label="${k[1]}"><span aria-hidden="true">${k[0]}</span><i></i></button>`).join('');
+  const title={boxes:'Addition within 10',mixed:'Use the pictures to solve',row:'Find the sum'}[layout];
+  let pics;
+  if(layout==='boxes')pics=`<div class="pa-boxes"><div class="pa-box">${items(a,k1,1)}</div><div class="pa-box">${items(b,k1,2)}</div></div>`;
+  else if(layout==='mixed')pics=`<div class="pa-boxes"><div class="pa-box wide">${items(a,k1,1)}${items(b,k2,2)}</div></div>`;
+  else pics=`<div class="pa-row"><div class="pa-col"><div class="pa-grp">${items(a,k1,1)}</div><b class="pa-n">${a}</b></div><span class="pa-op">+</span><div class="pa-col"><div class="pa-grp">${items(b,k1,2)}</div><b class="pa-n">${b}</b></div></div>`;
+  const eq=`<div class="pa-eq"><span>${a}</span><span>+</span><span>${b}</span><span>=</span></div>`;
+  $('#paApp').innerHTML=`<div class="sheet-h">${title}</div>${pics}<div class="pa-ans">${eq}<div id="paAns"></div></div>
+   <div class="fb" id="pafb" aria-live="polite"></div>
+   <div class="row" style="margin-top:12px"><button class="icon" id="paCount">Count with me</button><button class="next" id="paNext">Next problem</button></div>
+   <p class="small">Tap each picture to count it. Write how many in all.</p>`;
+  pa.ans=makeAnswer($('#paAns'),{max:10,isRight:n=>n===a+b,onEmpty:()=>{$('#pafb').textContent='Write your answer in the box first.';$('#pafb').className='fb no'},
+    onAnswer:n=>{const ok=n===a+b;if(ok){pa.solved=true;$('#pafb').textContent=`Yes! ${a} + ${b} = ${a+b}`;$('#pafb').className='fb ok';say(`Yes! ${a} plus ${b} equals ${a+b}!`);addStar();$('#paNext').classList.add('go')}
+      else{pa.tries++;oops();$('#pafb').className='fb no';if(pa.tries>=2){$('#pafb').textContent='Let’s count them together.';paCountAll()}else $('#pafb').textContent='Not quite. Tap each picture to count.'}return ok}});
+  $('#paNext').addEventListener('click',paNew);$('#paCount').addEventListener('click',paCountAll);
+  $$('#paApp .obj').forEach(o=>o.addEventListener('click',()=>{if(o.classList.contains('cnt'))return;pa.count++;o.classList.add('cnt');o.querySelector('i').textContent=pa.count;say(String(pa.count))}));
+}
+function paCountAll(){const g=pa,os=$$('#paApp .obj');g.timers.forEach(clearTimeout);g.timers=[];os.forEach(o=>{o.classList.remove('cnt');o.querySelector('i').textContent=''});g.count=0;
+  const later=(f,ms)=>g.timers.push(setTimeout(()=>{if(pa===g)f()},ms));
+  os.forEach((o,i)=>later(()=>{o.classList.add('cnt');o.querySelector('i').textContent=i+1;g.count=i+1;if(i===os.length-1)say(`${os.length}!`)},i*450));
+  const t=os.map((_,i)=>i+1).join(', ');later(()=>say(t),50)}
+SUB_INIT.pics=paNew;
+SUB_LINE.pics=()=>`Count the pictures with me! How many in all?`;
+
+/* =====================================================================
+   2. COUNT BY 10s - caterpillar with blank circles and a number bank
+   ===================================================================== */
+let ct=null;
+function ctNew(){
+  const miss=shuffle([1,2,3,4,5,6,7,8,9]).slice(0,4+rand(2)).sort((a,b)=>a-b);
+  const given=[1,2,3,4,5,6,7,8,9].filter(i=>!miss.includes(i));
+  const bank=shuffle(miss.map(i=>(i+1)*10).concat(shuffle(given).slice(0,6-miss.length).map(i=>(i+1)*10)));
+  ct={miss,filled:[],bank,tries:0};
+  const seg=i=>{const v=(i+1)*10,m=miss.includes(i);return `<div class="seg${m?' gap':''}" data-i="${i}" style="--c:${['#B8C4D6','#8C9AB0','#6E7D96'][i%3]}"><span>${m?'':v}</span><b class="legs" aria-hidden="true"></b></div>`};
+  $('#ctApp').innerHTML=`<div class="sheet-h">Counting by 10's</div>
+   <div class="cat" id="ctCat"><div class="chead" aria-hidden="true">${svgOf(F(buddies.between).id)}</div>${Array.from({length:10},(_,i)=>seg(i)).join('')}</div>
+   <div class="ctbank" id="ctBank">${bank.map(v=>`<button data-v="${v}">${v}</button>`).join('')}</div>
+   <div class="fb" id="ctfb" aria-live="polite"></div>
+   <div class="row" style="margin-top:12px"><button class="icon" id="ctSay">Count with me</button><button class="next" id="ctNext">New caterpillar</button></div>
+   <p class="small">Tap the number that goes in the glowing circle.</p>`;
+  ctMark();
+  $('#ctBank').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled||!ct)return;const gi=ct.miss.find(i=>!ct.filled.includes(i));if(gi==null)return;
+    const v=+b.dataset.v,want=(gi+1)*10,seg=$(`#ctCat .seg[data-i="${gi}"]`);
+    if(v===want){ct.filled.push(gi);b.disabled=true;b.classList.add('used');seg.classList.add('filled');seg.querySelector('span').textContent=v;say(String(v));ctMark();
+      if(ct.filled.length===ct.miss.length){$('#ctfb').textContent='You did it! 10, 20, 30 ... 100!';$('#ctfb').className='fb ok';$('#ctCat').classList.add('wiggle');
+        setTimeout(()=>say('Yes! 10, 20, 30, 40, 50, 60, 70, 80, 90, 100!'),700);addStar();$('#ctNext').classList.add('go')}}
+    else{ct.tries++;oops();shakeEl(b);const before=gi*10;$('#ctfb').className='fb no';$('#ctfb').textContent=before?`What comes after ${before}? Add 10 more.`:'What comes first?';if(ct.tries>=2)say(`${before}... what is 10 more?`)}});
+  $('#ctNext').addEventListener('click',ctNew);
+  $('#ctSay').addEventListener('click',()=>say('10, 20, 30, 40, 50, 60, 70, 80, 90, 100'));
+}
+function ctMark(){const gi=ct.miss.find(i=>!ct.filled.includes(i));$$('#ctCat .seg').forEach(s=>s.classList.toggle('now',+s.dataset.i===gi))}
+SUB_INIT.tens=ctNew;
+
+/* =====================================================================
+   2b. NUMBER GRID 0-20 - like her sheet: 0 on top, then rows of four.
+   Some numbers are printed, the empty boxes she writes in, in order.
+   ===================================================================== */
+let ng=null;
+function ngNew(){
+  if(ng&&ng.ans)ng.ans.destroy();
+  const miss=shuffle(Array.from({length:21},(_,i)=>i)).slice(0,7+rand(4)).sort((a,b)=>a-b);
+  ng={miss,filled:[],tries:0,ans:null};
+  const cell=n=>`<div class="ngc${miss.includes(n)?' gap':''}" data-n="${n}">${miss.includes(n)?'':n}</div>`;
+  $('#ngApp').innerHTML=`<div class="sheet-h">Number grid 0–20</div>
+   <div class="ng"><div class="ng0">${cell(0)}</div><div class="ngrid">${Array.from({length:20},(_,i)=>cell(i+1)).join('')}</div></div>
+   <div class="ss-q" id="ngq"></div><div id="ngAns"></div>
+   <div class="fb" id="ngfb" aria-live="polite"></div>
+   <div class="row" style="margin-top:12px"><button class="icon" id="ngSay">Count with me</button><button class="next" id="ngNext">New grid</button></div>`;
+  $('#ngNext').addEventListener('click',ngNew);
+  $('#ngSay').addEventListener('click',()=>say(Array.from({length:21},(_,i)=>i).join(', ')));
+  ngAsk();
+}
+function ngAsk(){
+  const cur=ng.miss.find(n=>!ng.filled.includes(n));
+  $$('#ngApp .ngc').forEach(c=>c.classList.toggle('now',+c.dataset.n===cur));
+  if(ng.ans){ng.ans.destroy();ng.ans=null}
+  if(cur==null){$('#ngq').textContent='';$('#ngAns').innerHTML='';$('#ngfb').textContent='You filled the whole grid, 0 to 20!';$('#ngfb').className='fb ok';
+    say('You did it! 0 to 20!');addStar();$('#ngNext').classList.add('go');return}
+  const prev=cur-1,next=cur+1;
+  $('#ngq').textContent=cur===0?'What number comes first?':`What comes after ${prev}?`;
+  ng.ans=makeAnswer($('#ngAns'),{max:20,isRight:n=>n===cur,
+    onEmpty:()=>{$('#ngfb').textContent='Write the number in the box.';$('#ngfb').className='fb no'},
+    onAnswer:n=>{if(n===cur){ng.filled.push(cur);const c=$(`#ngApp .ngc[data-n="${cur}"]`);c.textContent=cur;c.classList.add('filled');say(String(cur));$('#ngfb').textContent='';const g=ng;setTimeout(()=>{if(ng===g)ngAsk()},500);return true}
+      ng.tries++;oops();$('#ngfb').className='fb no';$('#ngfb').textContent=cur===0?'We start at 0.':`Count: ${prev}... what comes next?`;if(ng.tries%2===0)say(`${prev}, ...`);return false}});
+}
+SUB_INIT.grid=ngNew;
+SUB_LINE.grid=()=>'Fill in the missing numbers, 0 to 20!';
+SUB_LINE.tens=()=>`Help the caterpillar count by tens!`;
+
+/* =====================================================================
+   3. SUPER STAR SIGHT WORDS - color it, trace it, read it, cut & paste, write it
+   ===================================================================== */
+const SENT={
+ at:['The fox is at the den.','She is _ the den.','He is _ the nut.'],
+ is:['The cat is big.','The dog _ red.','It _ fun.'],
+ the:['I see the sun.','Look at _ cat.','We like _ dog.'],
+ a:['I see a bug.','It is _ hat.','I have _ pen.'],
+ and:['The cat and the dog run.','Mom _ Dad.','Red _ blue.'],
+ go:['We go to the park.','I can _ up.','Let us _ home.'],
+ he:['He has a red hat.','_ can run.','_ is my dad.'],
+ I:['I can jump.','_ see a bug.','_ like the sun.'],
+ see:['I see a big dog.','Can you _ me?','I _ the cat.'],
+ you:['I like you.','Can _ see it?','_ can run.'],
+ we:['We like to play.','_ can go.','_ see the sun.'],
+ in:['The cat is in the box.','The bug is _ the cup.','Get _ the van.'],
+ am:['I am six.','I _ big.','I _ a kid.'],
+ to:['I go to the park.','We go _ bed.','I like _ run.'],
+ it:['It is a fox.','I see _.','_ is red.'],
+ can:['I can hop.','We _ run.','You _ read.'],
+ on:['The hat is on the cat.','The bug is _ the log.','Sit _ the rug.'],
+ up:['The sun is up.','Look _!','Get _ now.'],
+ look:['Look at the bug.','_ at me!','_ at the sun.'],
+ like:['I like my cat.','We _ to run.','I _ red.'],
+ my:['This is my dog.','I see _ mom.','_ hat is red.'],
+ me:['Look at me.','Help _ please.','Play with _.'],
+ she:['She can run fast.','_ has a cat.','_ is at the den.'],
+ was:['The dog was wet.','It _ fun.','He _ sad.'],
+ have:['I have a pet.','We _ a van.','I _ a hat.'],
+ for:['This is for you.','A hat _ me.','A bun _ Dad.'],
+ his:['His cap is blue.','That is _ dog.','_ van is red.'],
+ here:['Come here, dog.','Sit _.','I am _.'],
+ big:['The bus is big.','A _ dog.','I am _.'],
+ red:['The hen is red.','I see a _ cap.','The sun is _.'],
+ run:['We run and play.','I can _.','The dog can _.'],
+ play:['Let us play.','We _ in the sun.','I _ with Mom.'],
+ said:['Mom said yes.','He _ hi.','She _ no.'],
+ with:['Play with me.','I go _ Dad.','A cat _ a hat.'],
+ all:['We all sit.','I ate it _.','_ the dogs run.'],
+ but:['I can run but not fly.','It is big _ fun.','I hop _ he runs.'],
+ did:['I did it!','He _ not go.','We _ it.'],
+ has:['She has a pig.','He _ a hat.','The cat _ a mat.'],
+ had:['I had a nap.','He _ a bun.','We _ fun.'],
+ him:['I see him.','Look at _.','I like _.'],
+ of:['A cup of milk.','A lot _ fun.','A bag _ nuts.'],
+ as:['As big as a bus.','As red _ a hat.','As fun _ a game.'],
+ girl:['The girl can run.','A _ and a dog.','The _ is six.'],
+ what:['What is that?','_ is it?','_ can you see?'],
+ her:['Her cat is fat.','I see _.','That is _ hat.']
+};
+const ssWords=()=>{const ws=(LISTS[list]&&LISTS[list].w||[]).filter(w=>SENT[w]);return ws.length?[...new Set(ws)]:Object.keys(SENT)};
+let ss=null;
+function ssNew(word){
+  const pool=ssWords(),cand=pool.filter(x=>!ss||x!==ss.w),w=word||cand[rand(cand.length)]||pool[0];
+  if(ss){clearTimeout(ss.timer);ss.tr&&ss.tr.destroy()}
+  ss={w,step:0,lock:false,timer:0,tr:null};
+  $('#ssApp').innerHTML=`<div class="ss-head"><div class="ss-star"><svg viewBox="0 0 100 96" aria-hidden="true"><path d="M50 4l13 28 30 4-22 21 6 30-27-15-27 15 6-30L7 36l30-4z" fill="#FFC93C" stroke="#3A2A00" stroke-width="3" stroke-linejoin="round"/></svg><span>${w}</span></div>
+   <div><div class="sheet-h" style="text-align:left;margin:0">Super Star Sight Words</div><div class="ss-steps" id="ssSteps"></div></div>
+   <button class="icon" id="ssHear" aria-label="Hear the word"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"></path><path d="M16 9a4 4 0 0 1 0 6"></path></svg></button></div>
+   <div id="ssBody"></div><div class="fb" id="ssfb" aria-live="polite"></div>
+   <div class="row" style="margin-top:12px"><button class="icon" id="ssOther">Another word</button></div>`;
+  $('#ssHear').addEventListener('click',()=>say(w));$('#ssOther').addEventListener('click',()=>ssNew());
+  ssStep();
+}
+const SS_STEPS=['Color the word','Trace the word','Read it','Cut and paste','Write the word'];
+function ssSteps(){$('#ssSteps').innerHTML=SS_STEPS.map((s,i)=>`<span class="${i<ss.step?'done':i===ss.step?'now':''}">${i<ss.step?'★':i+1}</span>`).join('')}
+function ssFb(t,ok){$('#ssfb').textContent=t;$('#ssfb').className='fb '+(ok?'ok':'no')}
+/* each step pays once: the first success locks it until the next step is drawn */
+function ssLater(f,ms){const g=ss;clearTimeout(g.timer);g.timer=setTimeout(()=>{if(ss===g)f()},ms)}
+function ssDone(msg){if(ss.lock)return;ss.lock=true;ssFb(msg,true);addStar();ss.step++;ssSteps();ssLater(ssStep,1300)}
+function ssStep(){
+  ss.lock=false;if(ss.tr&&ss.step!==1){ss.tr.destroy()}
+  ssSteps();ssFb('',true);const w=ss.w,b=$('#ssBody');const [readS,w1,w2]=SENT[w];
+  if(ss.step===0){const others=shuffle(Object.keys(SENT).filter(x=>x!==w&&x.length<=5)).slice(0,5),cells=shuffle([w,w,w,...others]);let found=0,ci=0;
+    b.innerHTML=`<div class="ss-q">Color the stars that say <b>${w}</b>.</div><div class="ss-stars">${cells.map(x=>`<button class="sst" data-w="${x}"><svg viewBox="0 0 100 96" aria-hidden="true"><path d="M50 4l13 28 30 4-22 21 6 30-27-15-27 15 6-30L7 36l30-4z"/></svg><span>${x}</span></button>`).join('')}</div>`;
+    say(`Color the stars that say ${w}.`);
+    b.querySelector('.ss-stars').addEventListener('click',e=>{const t=e.target.closest('.sst');if(!t||ss.lock||t.classList.contains('col'))return;
+      if(t.dataset.w===w){t.classList.add('col');t.style.setProperty('--fill',CRAYON[ci++%CRAYON.length]);found++;if(found===3)ssDone(`You found all the "${w}" stars!`)}
+      else{shakeEl(t);oops();ssFb(`That star says "${t.dataset.w}". Look for "${w}".`,false)}})}
+  else if(ss.step===1){b.innerHTML=`<div class="ss-q">Trace the word.</div><div class="trbox ss-tr" id="ssTr"></div><div class="row"><button class="icon" id="ssTrClr">Clear</button><button class="next" id="ssTrDone">Done</button></div>`;
+    const tr=ss.tr=makeTrace($('#ssTr'),w,{onPass:()=>ssDone('Beautiful tracing!'),onMiss:m=>ssFb(m,false)});
+    $('#ssTrClr').addEventListener('click',()=>tr.clear());$('#ssTrDone').addEventListener('click',()=>tr.check(true));say(`Trace the word ${w}.`)}
+  else if(ss.step===2){const html=readS.replace(new RegExp(`\\b(${w})\\b`,'i'),'<mark>$1</mark>');
+    b.innerHTML=`<div class="ss-q">Read it.</div><div class="ss-read">${html}</div><div class="row" style="justify-content:center"><button class="icon" id="ssReadMe">Read it to me</button><button class="know" id="ssIRead" style="padding:0 22px">I read it!</button></div>`;
+    $('#ssReadMe').addEventListener('click',()=>say(readS));$('#ssIRead').addEventListener('click',()=>{if(ss.lock)return;ss.lock=true;$('#ssIRead').disabled=true;ss.step++;ssSteps();ssFb('Great reading!',true);budAnim('hop');budTalk(pick(bud().cheer));ssLater(ssStep,900)})}
+  else if(ss.step===3){const letters=shuffle([...w]);let pos=0;
+    b.innerHTML=`<div class="ss-q">Cut and paste the word <b>${w}</b>.</div><div class="ss-slots" id="ssSlots">${[...w].map(()=>'<span></span>').join('')}</div><div class="ss-tiles" id="ssTiles">${letters.map((l,i)=>`<button data-l="${l}" data-i="${i}">${l}</button>`).join('')}</div>`;
+    say(`Put the letters in order to make ${w}.`);
+    $('#ssTiles').addEventListener('click',e=>{const t=e.target.closest('button');if(!t||t.disabled||ss.lock||pos>=w.length)return;
+      if(t.dataset.l===w[pos]){t.disabled=true;t.classList.add('used');$$('#ssSlots span')[pos].textContent=t.dataset.l;$$('#ssSlots span')[pos].classList.add('got');pos++;if(pos===w.length)ssDone(`You made "${w}"!`)}
+      else{shakeEl(t);oops();ssFb(`"${w}" starts ${pos?`with "${w.slice(0,pos)}", then`:'with'} "${w[pos]}".`,false)}})}
+  else if(ss.step===4){let si=0;const sents=[w1,w2];
+    const draw=()=>{ss.lock=false;const s=sents[si],cap=s.startsWith('_'),word=cap?w[0].toUpperCase()+w.slice(1):w;let pos=0;
+      const extra=shuffle('abcdefghilmnoprstu'.split('').filter(c=>!w.includes(c))).slice(0,2);const tiles=shuffle([...word.toLowerCase()].concat(extra));
+      b.innerHTML=`<div class="ss-q">Write the word. (${si+1} of 2)</div><div class="ss-read">${s.replace('_',`<span class="ss-blank" id="ssBlank">${[...word].map(()=>'<i></i>').join('')}</span>`)}</div><div class="ss-tiles" id="ssTiles">${tiles.map(l=>`<button data-l="${l}">${l}</button>`).join('')}</div><div class="row" style="justify-content:center"><button class="icon" id="ssReadMe">Read it to me</button></div>`;
+      $('#ssReadMe').addEventListener('click',()=>say(s.replace('_','blank')));
+      $('#ssTiles').addEventListener('click',e=>{const t=e.target.closest('button');if(!t||t.disabled||ss.lock||pos>=word.length)return;
+        if(t.dataset.l===word[pos].toLowerCase()){t.disabled=true;t.classList.add('used');const slot=$$('#ssBlank i')[pos];slot.textContent=word[pos];pos++;
+          if(pos===word.length){if(si===0){si=1;ss.lock=true;ssFb('Yes!',true);addStar();ssLater(draw,900)}else{say(s.replace('_',w));ssDone('You wrote it!')}}}
+        else{shakeEl(t);oops();ssFb(`Spell "${w}": ${[...w].join(' - ')}`,false)}})};draw()}
+  else{b.innerHTML=`<div class="ss-q">Super Star!</div><div class="ss-fin">${svgOf(bud().id)}</div>`;ssFb(`You're a Super Star with "${w}"!`,true);
+    party(bud(),`Super Star! You learned "${w}"!`,'star','Next word','Later');say(`Super Star! You learned ${w}!`)}
+}
+$('#pyes').addEventListener('click',()=>{if(partyMode==='star'){partyMode=null;ssNew()}});
+SUB_INIT.star=()=>ssNew();
+SUB_LINE.star=()=>`Let’s be a Super Star with sight words!`;
+
+/* =====================================================================
+   4. RHYMES - picture rows ("color the pictures that rhyme with the one on the left")
+               and flowers ("circle the words that rhyme")
+   ===================================================================== */
+const rhymes=(a,b)=>a.slice(1).toLowerCase()===b.slice(1).toLowerCase();
+const RH_EMO={mug:'☕',jug:'🏺',rat:'🐀',hug:'🤗',nut:'🥜',gem:'💎',cut:'✂️',hut:'🛖',tan:'😎',map:'🗺️',van:'🚐',can:'🥫',sad:'😢',bad:'👎',mad:'😠',bag:'👜',
+ jet:'✈️',yes:'✅',pet:'🐾',vet:'🩺',fit:'🏋️',sit:'🧘',lip:'👄',kit:'🧰',dog:'🐶',peg:'📌',fog:'🌫️',log:'🪵',cat:'🐱',hat:'🎩',bat:'🦇',bed:'🛏️',
+ sun:'☀️',fun:'🤪',cap:'🧢',bun:'🍞',rug:'',bug:'🐛',pen:'🖊️',fan:'🪭',hen:'🐔',ten:'🔟',top:'',cop:'👮',fox:'🦊',mop:'🧹'};
+const RH_ROWS=[['mug',['jug','rat','hug']],['nut',['gem','cut','hut']],['tan',['map','van','can']],['sad',['bad','mad','bag']],['jet',['yes','pet','vet']],['fit',['sit','lip','kit']],
+ ['dog',['peg','fog','log']],['cat',['hat','bat','bed']],['sun',['fun','cap','bun']],['rug',['mug','bug','van']],['pen',['fan','hen','ten']],['top',['cop','fox','mop']]];
+const pic=w=>{const e=RH_EMO[w];return eok(e)?`<span class="em" aria-hidden="true">${e}</span>`:`<span class="em txt" aria-hidden="true">${w}</span>`};
+let rp=null;
+function rpNew(){const rows=shuffle(RH_ROWS).slice(0,3);rp={rows,done:0};
+  $('#rpApp').innerHTML=`<div class="sheet-h">CVC Rhyming Words</div><div class="ss-q">Color the pictures that rhyme with the one on the left.</div>
+   <div class="rp-grid">${rows.map(([t,ws],r)=>`<div class="rp-row" data-r="${r}" style="--rc:${CRAYON[(r*2+rand(2))%CRAYON.length]}"><button class="rp t" data-w="${t}" aria-label="${t}">${pic(t)}<span class="lbl">${t[0].toUpperCase()+t.slice(1)}</span></button>${ws.map(w=>`<button class="rp" data-w="${w}" aria-label="${w}">${pic(w)}<span class="lbl">${w[0].toUpperCase()+w.slice(1)}</span></button>`).join('')}</div>`).join('')}</div>
+   <div class="fb" id="rpfb" aria-live="polite"></div><div class="row" style="margin-top:10px"><button class="next" id="rpNext">New rows</button></div>
+   <p class="small">Tap a picture to hear it. Tap the ones that rhyme to color them.</p>`;
+  $('#rpNext').addEventListener('click',rpNew);
+  $$('#rpApp .rp-row').forEach(row=>row.addEventListener('click',e=>{const b=e.target.closest('.rp');if(!b)return;const t=row.querySelector('.t').dataset.w,w=b.dataset.w;
+    if(b.classList.contains('t')){say(w);return}
+    if(b.classList.contains('col'))return;
+    if(rhymes(t,w)){b.classList.add('col');say(`${t}, ${w}. They rhyme!`);
+      const need=[...row.querySelectorAll('.rp:not(.t)')].filter(x=>rhymes(t,x.dataset.w)),got=need.filter(x=>x.classList.contains('col'));
+      if(got.length===need.length){row.classList.add('rdone');rp.done++;addStar();$('#rpfb').textContent=`All the ${t} rhymes!`;$('#rpfb').className='fb ok';if(rp.done===3)$('#rpNext').classList.add('go')}}
+    else{shakeEl(b);oops();say(`${t}, ${w}. They don't rhyme.`);$('#rpfb').textContent=`${t} and ${w} don't rhyme. Listen to the end sound.`;$('#rpfb').className='fb no'}}));
+}
+SUB_INIT.rhymepic=rpNew;SUB_LINE.rhymepic=()=>'Find the pictures that rhyme!';
+
+const FAM={at:'cat bat hat mat rat sat',an:'can fan man pan ran van',ag:'bag tag rag wag',ig:'big dig fig pig wig',op:'hop top mop pop cop',ug:'bug hug mug rug jug',
+ en:'hen pen ten men den',et:'get let met net pet wet',it:'bit fit hit kit sit',un:'bun fun run sun',og:'dog fog log hog jog',ot:'dot hot pot not',ap:'cap lap map nap tap',ed:'bed red fed'};
+const FL_SHEET=[['tag',['bag','lag','hog','wag','rag']],['met',['let','get','cat','hen','van']],['fig',['tag','dig','two','rig','gig']],['hop',['cap','lap','top','pop','sun']],['bug',['jud','gut','hid','rug','hut']]];
+let fl=null,flSheet=0;
+function flMake(){if(flSheet<FL_SHEET.length&&rand(3)>0){const f=FL_SHEET[(flSheet++)];return{c:f[0],p:shuffle(f[1])}}
+  const fams=Object.keys(FAM),f=fams[rand(fams.length)],ws=shuffle(FAM[f].split(' ')),c=ws[0],k=2+rand(2),yes=ws.slice(1,1+k);
+  const no=shuffle(fams.filter(x=>x!==f)).slice(0,5-yes.length).map(x=>{const a=FAM[x].split(' ');return a[rand(a.length)]});return{c,p:shuffle(yes.concat(no))}}
+function flNew(){const f=flMake();fl={...f,need:f.p.filter(w=>rhymes(f.c,w)),got:0};
+  const ang=[-90,-18,54,126,198];
+  $('#flApp').innerHTML=`<div class="sheet-h">Rhyming Words</div><div class="ss-q">Read the words on the flower. Tap the words that rhyme with the middle.</div>
+   <div class="flower" id="flower">${fl.p.map((w,i)=>`<button class="petal" data-w="${w}" style="--a:${ang[i]}deg">${w[0].toUpperCase()+w.slice(1)}</button>`).join('')}<button class="fcenter" id="flc">${fl.c[0].toUpperCase()+fl.c.slice(1)}</button></div>
+   <div class="fb" id="flfb" aria-live="polite"></div>
+   <div class="row" style="margin-top:10px"><button class="icon" id="flRead">Read them to me</button><button class="next" id="flNext">Next flower</button></div>`;
+  $('#flNext').addEventListener('click',flNew);$('#flc').addEventListener('click',()=>say(fl.c));
+  $('#flRead').addEventListener('click',()=>say(`${fl.c}. ${fl.p.join(', ')}`));
+  $('#flower').addEventListener('click',e=>{const b=e.target.closest('.petal');if(!b||b.classList.contains('col'))return;const w=b.dataset.w;
+    if(rhymes(fl.c,w)){b.classList.add('col');fl.got++;say(`${fl.c}, ${w}!`);if(fl.got===fl.need.length){$('#flower').classList.add('bloom');$('#flfb').textContent=`You found all the words that rhyme with ${fl.c}!`;$('#flfb').className='fb ok';addStar();$('#flNext').classList.add('go')}}
+    else{shakeEl(b);oops();$('#flfb').textContent=`${w} doesn't rhyme with ${fl.c}.`;$('#flfb').className='fb no';say(`${fl.c}, ${w}. No rhyme.`)}});
+}
+SUB_INIT.flower=flNew;SUB_LINE.flower=()=>'Read the petals and find the rhymes!';
+
+/* =====================================================================
+   5. LETTER SOUNDS - "Write the letter t under each picture whose name begins with /t/"
+   ===================================================================== */
+const LS={t:[['tree','🌳'],['turtle','🐢'],['tiger','🐯'],['tomato','🍅'],['tent','⛺'],['train','🚆'],['timer','⏲️']],
+ h:[['horse','🐴'],['house','🏠'],['hat','🎩'],['hen','🐔'],['heart','❤️'],['hammer','🔨']],
+ b:[['bus','🚌'],['bee','🐝'],['banana','🍌'],['bear','🐻'],['boat','⛵'],['bat','🦇']],
+ s:[['sun','☀️'],['sock','🧦'],['snake','🐍'],['star','⭐'],['seal','🦭']],
+ m:[['moon','🌙'],['mouse','🐭'],['monkey','🐒'],['milk','🥛'],['map','🗺️']],
+ p:[['pig','🐷'],['pizza','🍕'],['pen','🖊️'],['penguin','🐧'],['pear','🍐']],
+ d:[['dog','🐶'],['duck','🦆'],['drum','🥁'],['door','🚪'],['deer','🦌']],
+ c:[['cat','🐱'],['cake','🎂'],['car','🚗'],['cow','🐄'],['cup','☕']],
+ f:[['fish','🐟'],['fox','🦊'],['frog','🐸'],['fire','🔥'],['feather','🪶']],
+ r:[['rat','🐀'],['rabbit','🐰'],['rainbow','🌈'],['robot','🤖'],['ring','💍']],
+ l:[['lion','🦁'],['leaf','🍃'],['lemon','🍋'],['log','🪵'],['lips','👄']],
+ n:[['nose','👃'],['nut','🥜'],['net','🥅'],['nest','🪺']],
+ g:[['goat','🐐'],['gift','🎁'],['grapes','🍇'],['guitar','🎸']],
+ a:[['apple','🍎'],['ant','🐜'],['alligator','🐊']]};
+let ls=null,lsOrder=['t','h'];
+function lsNew(){
+  const letters=Object.keys(LS).filter(l=>l!=='a'),L=lsOrder.length?lsOrder.shift():letters[rand(letters.length)];
+  const mine=shuffle(LS[L].filter(([,e])=>eok(e))),k=Math.min(mine.length,2+rand(2));
+  const others=shuffle(Object.keys(LS).filter(x=>x!==L).flatMap(x=>LS[x]).filter(([w,e])=>w[0]!==L&&eok(e))).slice(0,4-k);
+  const items=shuffle(mine.slice(0,k).concat(others));ls={L,items,need:k,got:0};
+  $('#lsApp').innerHTML=`<div class="ls-head"><div class="ls-big">${L.toUpperCase()}${L}</div><div class="ss-q" style="text-align:left">Tap each picture whose name begins with the /${L}/ sound. Write <b>${L}</b> under it.</div></div>
+   <div class="ls-grid">${items.map(([w,e])=>`<button class="lsp" data-w="${w}" aria-label="${w}"><span class="em" aria-hidden="true">${e}</span><span class="ls-line"><b></b></span></button>`).join('')}</div>
+   <div class="fb" id="lsfb" aria-live="polite"></div>
+   <div class="row" style="margin-top:10px"><button class="icon" id="lsNames">Name the pictures</button><button class="icon" id="lsHear">Say the sound</button><button class="next" id="lsNext">Next letter</button></div>
+   <p class="small">Say each picture's name. Tap the ones that start with ${L}.</p>`;
+  say(`Which pictures begin with ${L}?`);
+  $('#lsNext').addEventListener('click',lsNew);$('#lsHear').addEventListener('click',()=>say(`${L}. ${LS[L].slice(0,2).map(x=>x[0]).join(', ')}.`));$('#lsNames').addEventListener('click',()=>say(items.map(x=>x[0]).join('. ')));
+  $('#lsApp .ls-grid').addEventListener('click',e=>{const b=e.target.closest('.lsp');if(!b||b.classList.contains('col'))return;const w=b.dataset.w;
+    if(w[0]===L){b.classList.add('col');b.querySelector('b').textContent=L;ls.got++;say(`${w} starts with ${L}!`);
+      if(ls.got===ls.need){$('#lsfb').textContent=`You found every /${L}/ picture!`;$('#lsfb').className='fb ok';addStar();$('#lsNext').classList.add('go')}}
+    else{shakeEl(b);oops();$('#lsfb').textContent=`${w} starts with ${w[0]}, not ${L}.`;$('#lsfb').className='fb no';say(`${w} starts with ${w[0]}.`)}});
+}
+SUB_INIT.letter=lsNew;SUB_LINE.letter=()=>'Which pictures start with the letter sound?';
+
+/* =====================================================================
+   6. TRACING - dotted numbers 0-20 (number sheet) and letters Aa-Zz (Tt / Hh sheets)
+   The guide is drawn from the same font; tracing passes when most of the guide
+   is covered and little ink strays off it.
+   ===================================================================== */
+function makeTrace(box,text,opts){
+  box.innerHTML=`<canvas class="tr-guide" aria-hidden="true"></canvas><canvas class="tr-ink" aria-label="Trace ${text} with your finger"></canvas>`;
+  const g=box.querySelector('.tr-guide'),ink=box.querySelector('.tr-ink');let pts=[],tol=10,passed=false,W=1,H=1;
+  const pad=makePad(ink,()=>({c:'#2F6BEA',er:false}),null,10);let alive=true;
+  function font(px){return `400 ${px}px Andika,"Comic Sans MS",sans-serif`}
+  function render(){W=box.clientWidth||1;H=box.clientHeight||1;const d=window.devicePixelRatio||1;g.width=Math.round(W*d);g.height=Math.round(H*d);
+    const c=g.getContext('2d');c.setTransform(d,0,0,d,0,0);c.clearRect(0,0,W,H);
+    let fs=H*.78;c.font=font(fs);const mw=c.measureText(text).width;if(mw>W*.9)fs*=W*.9/mw;
+    const base=H*.5+fs*.33;c.font=font(fs);c.textAlign='center';c.textBaseline='alphabetic';
+    c.strokeStyle=getComputedStyle(box).getPropertyValue('--trline')||'#C9D3E3';c.lineWidth=2;
+    [base-fs*.68,base-fs*.33,base].forEach((y,i)=>{c.setLineDash(i===1?[8,8]:[]);c.beginPath();c.moveTo(8,y);c.lineTo(W-8,y);c.stroke()});c.setLineDash([]);
+    c.fillStyle='rgba(143,163,196,.28)';c.fillText(text,W/2,base);
+    c.setLineDash([2,7]);c.lineCap='round';c.lineWidth=Math.max(2,fs*.018);c.strokeStyle='#7E8FAD';c.strokeText(text,W/2,base);c.setLineDash([]);
+    const o=document.createElement('canvas');o.width=Math.ceil(W);o.height=Math.ceil(H);const oc=o.getContext('2d');oc.font=font(fs);oc.textAlign='center';oc.textBaseline='alphabetic';oc.fillStyle='#000';oc.fillText(text,W/2,base);
+    const data=oc.getImageData(0,0,o.width,o.height).data,step=Math.max(3,Math.round(fs/30));pts=[];
+    for(let y=0;y<o.height;y+=step)for(let x=0;x<o.width;x+=step)if(data[(y*o.width+x)*4+3]>128)pts.push([x,y]);
+    tol=Math.max(9,fs*.085);}
+  const ro=new ResizeObserver(()=>{if(alive)render()});ro.observe(box);
+  if(document.fonts&&document.fonts.load)document.fonts.load(font(80)).then(render,render);
+  function score(){const inkp=pad.raw().flat();if(!inkp.length||!pts.length)return{cov:0,off:1,n:0};
+    const cell=tol,grid=new Map(),key=(x,y)=>Math.floor(x/cell)+','+Math.floor(y/cell);
+    inkp.forEach(p=>{const k=key(p[0],p[1]);(grid.get(k)||grid.set(k,[]).get(k)).push(p)});
+    const near=(x,y,r,gm)=>{const cx=Math.floor(x/cell),cy=Math.floor(y/cell),R=Math.ceil(r/cell);for(let i=-R;i<=R;i++)for(let j=-R;j<=R;j++){const a=gm.get((cx+i)+','+(cy+j));if(a)for(const p of a)if(Math.hypot(p[0]-x,p[1]-y)<=r)return true}return false};
+    let cov=0;pts.forEach(p=>{if(near(p[0],p[1],tol,grid))cov++});
+    const mg=new Map();pts.forEach(p=>{const k=key(p[0],p[1]);(mg.get(k)||mg.set(k,[]).get(k)).push(p)});
+    let off=0;inkp.forEach(p=>{if(!near(p[0],p[1],tol*1.7,mg))off++});
+    return{cov:cov/pts.length,off:off/inkp.length,n:inkp.length}}
+  function check(manual){if(passed)return true;const s=score();
+    if(s.cov>=.6&&s.off<=.3){passed=true;box.classList.add('traced');opts.onPass&&opts.onPass(s);return true}
+    if(manual){opts.onMiss&&opts.onMiss(s.n===0?'Trace over the gray dots with your finger.':s.off>.3?'Stay on the dots. Try again!':'Keep going! Trace all of it.')}
+    return false}
+  const up=()=>setTimeout(()=>{if(alive)check(false)},120);ink.addEventListener('pointerup',up);
+  return{check,destroy(){alive=false;ro.disconnect();pad.destroy()},clear(){pad.clear();passed=false;box.classList.remove('traced')},score,mask:()=>pts.map(p=>p.slice()),get passed(){return passed}};
+}
+const TR_NUMS=Array.from({length:21},(_,i)=>String(i)),TR_LET='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(c=>c+c.toLowerCase());
+let tr=null,trKind=store.get('trKind','nums');
+function trDone(){return store.get('traced',{nums:[],letters:[]})}
+function trNew(kind,item){if(tr&&tr.t)tr.t.destroy();trKind=kind||trKind;store.set('trKind',trKind);const all=trKind==='nums'?TR_NUMS:TR_LET,done=trDone()[trKind]||[];
+  item=item!=null?item:(all.find(x=>!done.includes(x))||all[rand(all.length)]);
+  $('#trApp').innerHTML=`<div class="row" id="trKinds"><button class="chip" data-k="nums" aria-pressed="${trKind==='nums'}">Numbers 0–20</button><button class="chip" data-k="letters" aria-pressed="${trKind==='letters'}">Letters</button></div>
+   <div class="trgrid ${trKind}" id="trGrid">${all.map(x=>`<button data-x="${x}" class="${done.includes(x)?'ok':''}${x===item?' cur':''}">${x}</button>`).join('')}</div>
+   <div class="sheet-h" style="margin-top:6px">Trace <span id="trWhat">${item}</span></div>
+   <div class="trbox" id="trBox"></div>
+   <div class="fb" id="trfb" aria-live="polite"></div>
+   <div class="row"><button class="icon" id="trHear">Hear it</button><button class="icon" id="trClr">Clear</button><button class="next" id="trCheck">Done</button><button class="next" id="trNext">Next</button></div>
+   <p class="small">Trace over the dots with your finger. Start at the top.</p>`;
+  const spoken=trKind==='nums'?item:`${item[0]}. Big ${item[0]} and little ${item[1]}`;
+  tr={item,t:makeTrace($('#trBox'),item,{onPass:()=>{const d=trDone(),first=!d[trKind].includes(item);if(first){d[trKind].push(item);store.set('traced',d)}
+      const btn=$(`#trGrid button[data-x="${item}"]`);btn&&btn.classList.add('ok');const made=trKind==='nums'?item:item[0]+' and '+item[1];
+      /* one star per item, ever: retracing is welcome practice but doesn't pay again */
+      $('#trfb').textContent=first?`Great tracing! You made ${made}.`:`Great practice! You already have a star for ${made}.`;$('#trfb').className='fb ok';
+      if(first)addStar();else{budAnim('hop');budTalk(pick(bud().cheer))}$('#trNext').classList.add('go')},
+    onMiss:m=>{$('#trfb').textContent=m;$('#trfb').className='fb no';budAnim('wob');budTalk(m)}})};
+  $('#trKinds').addEventListener('click',e=>{const c=e.target.closest('.chip');if(c)trNew(c.dataset.k)});
+  $('#trGrid').addEventListener('click',e=>{const b=e.target.closest('button');if(b)trNew(trKind,b.dataset.x)});
+  $('#trHear').addEventListener('click',()=>say(spoken));$('#trClr').addEventListener('click',()=>{tr.t.clear();$('#trfb').textContent=''});
+  $('#trCheck').addEventListener('click',()=>tr.t.check(true));
+  $('#trNext').addEventListener('click',()=>{const i=all.indexOf(item);trNew(trKind,all[(i+1)%all.length])});
+}
+SUB_INIT.tnum=()=>trNew();SUB_LINE.tnum=()=>'Let’s trace together, nice and slow!';
+
+/* ---------- start each tab on the activity she used last ---------- */
+['math','between','words','phonics','tracing'].forEach(sec=>{if($('#'+sec)&&$$('.sub',$('#'+sec)).length)showSub(sec,store.get('sub_'+sec,''))});
+/* read-only hook for _tests/test_practice_pad.py */
+window.__sheets={get ng(){return ng},emojiOk,ssGo(n){ss.step=n;ssStep()},get partyQueue(){return partyQueue.length},get pa(){return pa},get ct(){return ct},get ss(){return ss},get fl(){return fl},get ls(){return ls},get tr(){return tr},SENT,RH_ROWS,rhymes,showSub,makeTrace};
+
+const TABS=['math','between','words','phonics','tracing'];
+function tab(name){if(!TABS.includes(name))name='math';TABS.forEach(t=>{$('#'+t).hidden=t!==name;$('#tab-'+t).setAttribute('aria-selected',t===name)});if(location.hash!=='#'+name)try{history.replaceState(null,'','#'+name)}catch(e){}budTab(name);initVisible(name)}
 TABS.forEach(t=>$('#tab-'+t).addEventListener('click',()=>tab(t)));
 window.addEventListener('hashchange',()=>tab(location.hash.slice(1)));
 
